@@ -4,14 +4,29 @@
   "private": true,
   "scripts": {
     "build": "nuxt build",
-    "dev": "nuxt dev",
+    "dev": "nuxt dev --host",
     "generate": "nuxt generate",
     "preview": "nuxt preview",
-    "postinstall": "nuxt prepare"
+    "postinstall": "nuxt prepare",
+    "seed": "tsx server/db/seed.ts"
   },
   "dependencies": {
+    "@nuxt/ui": "^4.8.1",
+    "argon2": "^0.44.0",
+    "better-sqlite3": "^12.10.0",
+    "drizzle-orm": "^0.45.2",
     "nuxt": "^4.4.6",
     "vue": "^3.5.34",
-    "vue-router": "^5.0.7"
+    "vue-router": "^5.0.7",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.0.7",
+    "@vue/test-utils": "^2.4.10",
+    "drizzle-kit": "^0.31.10",
+    "happy-dom": "^20.9.0",
+    "tsx": "^4.22.4",
+    "unplugin-auto-import": "^21.0.0",
+    "vitest": "^4.1.8"
   }
 }
